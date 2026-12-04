@@ -114,7 +114,7 @@ If the transcript segment has tangents or loose pacing for short-form, provide a
 Platform-ready. Short, punchy:
 - One-line hook (complements, doesn't duplicate the video hook)
 - 1-2 lines of context or value tease
-- CTA ("Follow for more Claude Code tips" or "Full breakdown linked in bio")
+- Two CTAs, in this order [Samin, Dec 4, 2026]: the Instagram comment keyword ("Comment WORD for the guide."), then follow for more ("Follow for more AI tools like this."). A clip that has its own spoken or on-screen ending uses the same two lines there.
 
 **Hashtags:**
 5-10 relevant. Mix of:
@@ -192,3 +192,9 @@ status: draft
 - **Comments = algorithm fuel.** Contrarian takes, surprising stats, and hot takes drive comments, which drive reach.
 - **3-5 clips per video is the sweet spot.** More and quality drops. Fewer and you're leaving content on the table.
 - **Don't over-produce.** Captions should sound natural, not copywritten. your voice is direct and conversational.
+
+## Samin's standing rules for reels [Samin, Dec 4, 2026]
+
+- **Two CTAs end every reel**: first the Instagram comment ask, `Comment WORD for the guide.`, then a follow-for-more line, e.g. `Follow for more AI tools like this.` This replaces the earlier second CTA "Or copy the link and give this to your agent. Get the guide."
+- **Never a line saying he hasn't tried, tested or used it** ("I haven't tried it yet"), in scripts, overlays or captions. Stay accurate by not claiming a trial.
+- **"Both styles"** means two reels of the same script: one in his hyperedit style and one in his Pokemon Claude style.
