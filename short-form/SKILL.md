@@ -114,7 +114,7 @@ If the transcript segment has tangents or loose pacing for short-form, provide a
 Platform-ready. Short, punchy:
 - One-line hook (complements, doesn't duplicate the video hook)
 - 1-2 lines of context or value tease
-- Two CTAs, in this order [Samin, Dec 4, 2026]: the Instagram comment keyword ("Comment WORD for the guide."), then follow for more ("Follow for more AI tools like this."). A clip that has its own spoken or on-screen ending uses the same two lines there.
+- One CTA, matched to the platform [Samin, Dec 4, 2026]: the Instagram caption (and Instagram cut) uses the comment keyword ("Comment WORD for the guide."); the YouTube Shorts caption (and YouTube cut) uses follow for more ("Follow for more AI tools like this."), since YouTube has no DMs. A clip with its own spoken or on-screen ending gets one export per platform with that line.
 
 **Hashtags:**
 5-10 relevant. Mix of:
@@ -195,6 +195,6 @@ status: draft
 
 ## Samin's standing rules for reels [Samin, Dec 4, 2026]
 
-- **Two CTAs end every reel**: first the Instagram comment ask, `Comment WORD for the guide.`, then a follow-for-more line, e.g. `Follow for more AI tools like this.` This replaces the earlier second CTA "Or copy the link and give this to your agent. Get the guide."
-- **Never a line saying he hasn't tried, tested or used it** ("I haven't tried it yet"), in scripts, overlays or captions. Stay accurate by not claiming a trial.
+- **Every reel ships two exports, one CTA each, identical before the CTA**: the **Instagram** export ends on `Comment WORD for the guide.`; the **YouTube** export ends on a follow-for-more line, e.g. `Follow for more AI tools like this.` (YouTube has no DMs). A posted reel never says both. Samin: "there should be two versions ... We need to always remember to do these double CTAs, like different CTAs for the same video." The old "Or copy the link and give this to your agent. Get the guide." is retired.
+- **Never hedge**, in scripts, overlays or captions: no "it's early", no "you set it up by hand", no "I haven't tried it yet" (or tested, or used). Stay accurate by leaving those claims out.
 - **"Both styles"** means two reels of the same script: one in his hyperedit style and one in his Pokemon Claude style.
